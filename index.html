@@ -42,7 +42,7 @@ footer a{color:var(--acc)}
 <p>Hardware Engineer, High Voltage Team · Team Phantom, SFU Formula SAE Electric</p>
 <div class="links"><a href="mailto:ssk45@sfu.ca">ssk45@sfu.ca</a><a href="https://www.linkedin.com/in/shakiba-kamali">LinkedIn</a></div>
 </div></div>
-<nav aria-label="Projects"><div class="wrap"><a href="#p01">Pre-Charge PCB</a><a href="#p02">DC-DC Power Board</a><a href="#p03">BMS Board</a><a href="#p04">HV Vehicle Wiring</a><a href="#p05">HiWonder Robot</a><a href="#p06">Robot CAD</a></div></nav>
+<nav aria-label="Projects"><div class="wrap"><a href="#p01">Pre-Charge PCB</a><a href="#p02">DC-DC Power Board</a><a href="#p03">BMS Board</a><a href="#p04">HV Vehicle Wiring</a><a href="#p05">HiWonder Robot</a><a href="#p06">Robot CAD</a><a href="#p07">Conveyor Sortation</a></div></nav>
 <main class="wrap">
 <article id="p01">
 <header><span class="num">01</span><div><h2>Pre-Charge PCB <span class="sub">Debugging &amp; Testing</span></h2><p class="ctx">Team Phantom · Formula SAE Electric</p></div></header>
@@ -74,6 +74,12 @@ footer a{color:var(--acc)}
 <div class="figs"><figure><a href="p15.jpg"><img src="p15.jpg" alt="Robot CAD: Gripper concept" loading="lazy"></a><figcaption>Gripper concept</figcaption></figure><figure><a href="p16.jpg"><img src="p16.jpg" alt="Robot CAD: SolidWorks CAD" loading="lazy"></a><figcaption>SolidWorks CAD</figcaption></figure><figure><a href="p17.jpg"><img src="p17.jpg" alt="Robot CAD: Dimensioned drawing" loading="lazy"></a><figcaption>Dimensioned drawing</figcaption></figure></div>
 <dl><div><dt>What</dt><dd>Reverse engineered robot parts and developed a removable gripper attachment for a robotic arm.</dd></div><div><dt>How</dt><dd>Recreated editable SolidWorks models, contributed to a 60-part assembly, prepared GD&amp;T drawings and 3D-printed a gripper sleeve.</dd></div><div><dt>Result</dt><dd>Produced assembly models and engineering drawings, then tested the printed gripper attachment.</dd></div></dl>
 <ul class="tags"><li>SolidWorks</li><li>Reverse engineering</li><li>GD&amp;T</li><li>Prototyping</li></ul>
+</article>
+<article id="p07">
+<header><span class="num">07</span><div><h2>Automated Conveyor Assembly &amp; Sortation</h2><p class="ctx">SFU MSE 310 team project · December 2026</p></div></header>
+<div class="figs"><figure><a href="conveyor-training-rig.jpg"><img src="conveyor-training-rig.jpg" alt="Annotated trainer showing the upper feed, assembly station and downstream inspection and rejection sensors" loading="lazy"></a><figcaption>Training conveyor</figcaption></figure><figure><a href="conveyor-process-flow.png"><img src="conveyor-process-flow.png" alt="Controller flowchart showing ring admission, timed release, material inspection and queued rejection decisions" loading="lazy"></a><figcaption>Controller process flow</figcaption></figure><figure><a href="conveyor-operator-panel.jpg"><img src="conveyor-operator-panel.jpg" alt="LabVIEW operator panel with equipment indicators, production counts and acceptance rate before a run" loading="lazy"></a><figcaption>LabVIEW operator panel</figcaption></figure></div>
+<dl><div><dt>What</dt><dd>Co-developed a LabVIEW controller for a training conveyor that assembled plastic rings onto aluminum posts, inspected each piece and diverted incomplete assemblies.</dd></div><div><dt>How</dt><dd>Mapped the feed, assembly, inspection and rejection sequence. Used NI-DAQmx to connect sensors and solenoids, and a first-in, first-out queue to match inspection decisions to pieces arriving at the reject station. The operator panel showed equipment status, estimated hopper count, accepted and rejected totals, and acceptance rate.</dd></div><div><dt>Result</dt><dd>Adjusted ring-release timing and corrected the plastic-only rejection logic. Observed the conveyor reject both loose rings and loose posts after the fix. Batch acceptance rate remained unmeasured, and the verification review identified a startup reset that overwrote saved counts.</dd></div></dl>
+<ul class="tags"><li>LabVIEW</li><li>NI-DAQmx</li><li>Process mapping</li><li>Conveyor sortation</li><li>Functional testing</li></ul>
 </article>
 </main>
 <footer class="wrap">Shakiba Kamali · <a href="mailto:ssk45@sfu.ca">ssk45@sfu.ca</a> · <a href="https://www.linkedin.com/in/shakiba-kamali">linkedin.com/in/shakiba-kamali</a></footer>
